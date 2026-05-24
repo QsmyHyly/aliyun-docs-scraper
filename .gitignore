@@ -1,0 +1,21 @@
+# 数据库文件
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# WorkBuddy
+.workbuddy/
+
+# 导出产物（每次都可重新生成）
+exports/
+
+# 系统文件
+Thumbs.db
+.DS_Store
